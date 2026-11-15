@@ -1,4 +1,4 @@
-"""Local QR image decoding; decoded URLs are never opened by this module."""
+
 from __future__ import annotations
 
 from urllib.parse import urlparse
