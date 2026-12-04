@@ -1,4 +1,4 @@
-# AI-Powered Digital Security Assistant
+ AI-Powered Digital Security Assistant
 
 Developed and integrated by: Madhav Mahajan  
 Project type: College project
