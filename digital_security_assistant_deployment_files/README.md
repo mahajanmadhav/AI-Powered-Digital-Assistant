@@ -1,17 +1,17 @@
 # AI-Powered Digital Security Assistant
 
-**Developed and integrated by:** Madhav Mahajan  
-**Project type:** College minor project / final evaluation prototype
+Developed and integrated by:** Madhav Mahajan  
+Project type:** College project
 
-## Overview
+Overview
 
 Digital Security Assistant is a Python web application that helps users perform an initial security screening of suspicious URLs, SMS messages, email text, QR codes, and authorised websites. It presents clear evidence, practical recommendations, and role-scoped scan history.
 
 The application is designed as a preliminary decision-support tool. It does not guarantee that content or a website is safe, malicious, reachable, or exploitable.
 
-## Implemented Features
+Implemented Features
 
-### URL screening
+ URL screening
 
 - Validates URL format.
 - Performs eight local structure checks:
@@ -27,14 +27,14 @@ The application is designed as a preliminary decision-support tool. It does not 
 - Displays findings, evidence, and a recommended action.
 - Does not open submitted URLs.
 
-### SMS and email screening
+SMS and email screening
 
 - Uses transparent local rules for urgency, account restrictions, KYC/account-verification requests, credential requests, payment requests, prize bait, and embedded URL indicators.
 - Shows every triggered rule, matched evidence, and score contribution.
 - Reuses the URL analyser for embedded HTTP(S) links without double-counting generic link indicators.
 - Email screening also checks generic greetings.
 
-### QR-code screening
+QR-code screening
 
 - Decodes PNG, JPG, and JPEG QR images locally using OpenCV.
 - Displays the exact decoded content.
@@ -42,14 +42,14 @@ The application is designed as a preliminary decision-support tool. It does not 
 - Treats plain-text QR content as plain text and does not invent a URL score.
 - Never opens decoded URLs.
 
-### Authorised Website Security Review
+Authorised Website Security Review
 
 - Performs a passive review of one authorised website page.
 - Checks transport scheme, common security headers, cookie attributes, insecure HTTP form actions, and mixed-content references.
 - Requires the user to confirm that they own the website or have permission to review it.
 - Does not crawl websites, submit forms, test passwords, exploit vulnerabilities, or claim that a website is exploitable.
 
-### Role-based accounts and scan history
+Role-based accounts and scan history
 
 - First-run administrator setup.
 - Standard user registration and login.
@@ -59,15 +59,15 @@ The application is designed as a preliminary decision-support tool. It does not 
 - Administrators can view all account activity, all scan history, overall metrics, and registered accounts.
 - Scan history is stored in SQLite with a shortened, redacted preview where possible.
 
-## Result States
+ Result States
 
 The application uses the following screening outcomes:
 
-- **Potential threat detected** — one or more local warning indicators were found.
-- **No obvious warning signs found** — no implemented local pattern matched; this is not proof of safety.
-- **Unable to complete assessment** — the input was invalid or a review could not be completed.
+- Potential threat detected** — one or more local warning indicators were found.
+- No obvious warning signs found** — no implemented local pattern matched; this is not proof of safety.
+- Unable to complete assessment** — the input was invalid or a review could not be completed.
 
-## Technology Stack
+ Technology Stack
 
 - Python
 - Streamlit
@@ -76,7 +76,7 @@ The application uses the following screening outcomes:
 - pandas
 - certifi
 
-## Setup and Launch
+Setup and Launch
 
 ```bash
 cd /Users/madhavmahajan/Documents/Codex/2026-10-24/files-pasted-by-the-user-act
